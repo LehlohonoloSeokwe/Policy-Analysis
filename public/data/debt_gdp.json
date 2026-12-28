@@ -6,12 +6,12 @@
   "frequency": "Annual",
   "sourceName": "World Bank / National Treasury Budget Review",
   "sourceUrl": "https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=ZA",
-  "retrievalDate": "2026-10-29",
+  "retrievalDate": "2026-12-28",
   "lastPeriod": "2024",
-  "latestValue": 82.76,
-  "previousValue": 79.41,
-  "changeAbsolute": 3.35,
-  "changePercentage": 4.22,
+  "latestValue": 78.98,
+  "previousValue": 75.92,
+  "changeAbsolute": 3.06,
+  "changePercentage": 4.03,
   "qualityStatus": "VERIFIED",
   "directionFavorable": "down",
   "seriesCode": "GC.DOD.TOTL.GD.ZS",
@@ -76,33 +76,33 @@
     },
     {
       "period": "2018",
-      "value": 59.1
+      "value": 57.1
     },
     {
       "period": "2019",
-      "value": 64.59,
+      "value": 62.19,
       "annotation": "SOE bailouts (Eskom) & fiscal slippage"
     },
     {
       "period": "2020",
-      "value": 75.73,
+      "value": 72.62,
       "annotation": "COVID stimulus & revenue collapse"
     },
     {
       "period": "2021",
-      "value": 74.08
+      "value": 71.02
     },
     {
       "period": "2022",
-      "value": 76.23
+      "value": 72.7
     },
     {
       "period": "2023",
-      "value": 79.41
+      "value": 75.92
     },
     {
       "period": "2024",
-      "value": 82.76,
+      "value": 78.98,
       "annotation": "Primary budget surplus achieved; stabilization target"
     }
   ],
